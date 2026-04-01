@@ -1,0 +1,211 @@
+body{
+      background-color: #432818;
+      font-family:titillium-web-extralight {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.titillium-web-light {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.titillium-web-regular {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.titillium-web-semibold {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.titillium-web-bold {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.titillium-web-black {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.titillium-web-extralight-italic {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.titillium-web-light-italic {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.titillium-web-regular-italic {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.titillium-web-semibold-italic {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.titillium-web-bold-italic {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+;
+}
+h1{
+      text-align: center;
+      color: #99582a;
+      padding: 30px;
+      text-align: center;
+      background: #1abc9c;
+      font-size: 30px;
+      margin: -10px;
+}
+
+h2{
+      text-decoration: underline;
+      color: #ffe6a7;
+      margin-left: 15rem;
+      padding-right: 15rem;
+      padding-top: 10px;
+}
+article{
+      color: #bb9457;
+      
+      margin-left: 17rem;
+}
+
+nav{
+      background-color: aquamarine;
+      margin: -15.55px;
+      padding:-10px;
+      }
+
+nav ul {
+  list-style-type: none;
+  display: flex;
+  justify-content: center;
+  align-items: start;      
+  gap: 80px;
+  padding-right:30px ;
+}
+
+nav a {
+  color: rgba(226, 41, 41, 0.76);
+  padding: 2px 2px;
+  text-decoration: none;
+  text-align: center;
+}
+
+
+nav a:hover {
+  background-color: #803535;
+  color: rgb(226, 23, 23);
+  border-radius: 15px;
+}
+
+aside{ 
+      float: left;
+      width: 15%;
+      height: 1180px;
+      padding: 15px; 
+      color: #bb9457; 
+      box-sizing: border-box; 
+      background-color: #6f1d1b; 
+      margin:0px 0px 0px -10px;
+       } 
+
+aside ul{ 
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      text-align: center; 
+      }
+
+aside li {
+  color: rgba(226, 41, 41, 0.76);
+  padding: 15rem 185rem;
+  text-decoration: none;
+  text-align: center;
+}
+
+
+aside li:hover {
+  background-color: #e4dbdb;
+  color: rgb(17, 16, 16);
+  border-radius: 15ch;
+}
+
+
+aside li{
+      padding: 20px;
+}      
+
+ table,td,th{
+      border-radius: 10px;
+      border-collapse: collapse;
+      background-color: #2e2929;   
+      padding: 16px; 
+      border-style: dashed;
+}
+
+table{
+      color: #bb9457;
+      text-align: center;
+      width: 50px;
+      margin-left: auto;
+      margin-right: auto;
+      margin: 0 auto;
+      margin-top: 10px;
+}
+td{
+  list-style-type: none;
+}
+
+.container{
+  background-color: #161414;
+  margin: -10px;
+  padding: 10px;
+} 
+.container1{
+  background-color: #807b78;
+  margin-left: 250px;
+  margin-right: 250px;
+  border-radius: 15px;
+  padding: 10px;
+}
+input[type=text],input[type=number] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+  margin-top: 6px;
+  margin-bottom: 10px;
+  resize: vertical;
+}
+
+input[type=submit] {
+  background-color: #04AA6D;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+}
+
+
